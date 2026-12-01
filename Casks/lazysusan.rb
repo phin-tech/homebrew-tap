@@ -1,6 +1,6 @@
 cask "lazysusan" do
-  version "0.0.3"
-  sha256 "a34d646d6a13ac859425acbdf2c0533b6f0f78fe255acd0da720eb582d451c0d"
+  version "0.0.4"
+  sha256 "72e668397ac315cc5fe751a8e54a6d14de40a06c5dc59f1b9cdd124751dc8473"
 
   url "https://github.com/phin-tech/lazy-susan/releases/download/v#{version}/LazySusan-#{version}.zip"
   name "Lazy Susan"
