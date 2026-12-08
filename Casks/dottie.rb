@@ -1,6 +1,6 @@
 cask "dottie" do
-  version "0.12.2"
-  sha256 "354e26081cf2b2721dc2c489d64478c4a3260aa0dbe1219b2625a12d0a4d5901"
+  version "0.12.3"
+  sha256 "78430f0ed73ddf1ff2d972344725d43e8b74a82a93db9d74a9ede7fc7007b576"
 
   url "https://github.com/phin-tech/dottie/releases/download/v#{version}/Dottie-#{version}.zip"
   name "Dottie"
