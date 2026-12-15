@@ -1,6 +1,6 @@
 cask "patchbay" do
-  version "0.3.1"
-  sha256 "67d7997cfc95fefc80d89097970453412dcad2f6e863dfee04820ab92bfae2c4"
+  version "0.3.2"
+  sha256 "c73d92e27ee8409dd484b8188556a8bf0466632c7351cdab575823a26825b520"
 
   url "https://github.com/phin-tech/patchbay/releases/download/v#{version}/patchbay-#{version}.zip"
   name "Patchbay"
