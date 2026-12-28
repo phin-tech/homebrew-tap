@@ -1,6 +1,6 @@
 cask "infinite-monkeys" do
-  version "0.2.2"
-  sha256 "00d7e2ebc115d46308fab73802d795e5c480c1a429184388bd44260f5d8eec09"
+  version "0.2.3"
+  sha256 "ea803cdfd8c290b2c21ac41b4678ba0b069aa65f576395be15ccd1f646f994a5"
 
   url "https://github.com/phin-tech/infinite-monkeys/releases/download/v#{version}/Infinite-Monkeys-v#{version}-macos-arm64.zip"
   name "Infinite Monkeys"
