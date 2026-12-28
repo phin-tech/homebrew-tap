@@ -1,6 +1,6 @@
 cask "infinite-monkeys" do
-  version "0.2.1"
-  sha256 "af2617d13157cf1327d810715e228fad3632921c6e03c34c9caa54b03f7af753"
+  version "0.2.2"
+  sha256 "00d7e2ebc115d46308fab73802d795e5c480c1a429184388bd44260f5d8eec09"
 
   url "https://github.com/phin-tech/infinite-monkeys/releases/download/v#{version}/Infinite-Monkeys-v#{version}-macos-arm64.zip"
   name "Infinite Monkeys"
@@ -16,6 +16,7 @@ cask "infinite-monkeys" do
   depends_on macos: ">= :tahoe"
 
   app "Infinite Monkeys.app"
+  binary "#{appdir}/Infinite Monkeys.app/Contents/Helpers/monkey-do", target: "monkey-do"
 
   zap trash: [
     "~/Library/Preferences/tech.phin.monkeys-desktop.plist",
